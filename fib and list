@@ -1,0 +1,26 @@
+import random
+
+def fib(i):
+    a, b = 0, 1
+    for i in range(i):
+        a, b = b, a + b
+    return b
+
+print(fib(5))
+
+a = [random.randint(0, 9) for n in range(5)]
+b = [random.randint(0, 9) for k in range(5)]
+
+def common(a,b):
+    a.sort()
+    b.sort()
+    print(a)
+    print(b)
+    c = []
+    d = []
+    for i in range(len(a)):
+            if a[i] in b:
+                c.append(a[i])
+    d = list(set(c))
+    return d
+print(common(a,b))
