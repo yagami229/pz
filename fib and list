@@ -54,3 +54,12 @@ for word in text.split():
     if word in dict: dict[word] += 1
     else: dict[word] = 1
 print(dict)
+
+
+def summa(nums: list[int]) -> int:
+    s = 0
+    for i in range(len(nums) - 1):
+        s += abs(nums[i+1] - nums[i])
+        
+    return s 
+print(summa([4, 8, 11, 3, 5]))
