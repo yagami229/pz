@@ -63,3 +63,17 @@ def summa(nums: list[int]) -> int:
         
     return s 
 print(summa([4, 8, 11, 3, 5]))
+
+
+def fc(l: list[int]) -> int:
+    return sum([abs(l[i] - l[i-1]) for i in range(1, len(l))])
+print(fc([1, 3, 5, 6, 8, 2, 8, 9]))
+
+
+def super(n: int):
+    superlist = []
+    l = list(range (1, n + 1))
+    for i in range(1, n + 1):
+        superlist.append(l[0:i])
+    return superlist
+print(super(5))
